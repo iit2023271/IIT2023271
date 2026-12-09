@@ -1,102 +1,113 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Saladi%20Vishnu%20Vardhan&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%20Developer%20%7C%20IIIT%20Allahabad&descAlignY=60&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Saladi%20Vishnu%20Vardhan&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%7C%20AI%20Agents%20%7C%20Full-Stack%20%7C%20IIIT%20Allahabad&descAlignY=60&descSize=18)
 
 <p align="center">
-  <img src="profile-pic.jpg" width="280" style="border-radius: 24px; border: 3px solid #3DDC84;" alt="Saladi Vishnu Vardhan" />
+  <img src="profile-pic.jpg" width="280" style="border-radius: 24px; border: 3px solid #00D9FF;" alt="Saladi Vishnu Vardhan" />
 </p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=3DDC84&center=true&vCenter=true&width=700&lines=Android+apps+that+actually+ship;Java+%7C+Kotlin+%7C+Camera2+%7C+Overlays;7+Android+apps+built%2C+signed+and+released;B.Tech+IT+%40+IIIT+Allahabad+%7C+CGPA+8.71;Code.+Ship.+Repeat.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Software+Engineer+%7C+IIIT+Allahabad;Building+AI+agents+that+actually+work;Full-stack+systems%2C+end+to+end;Android+apps+people+actually+use;Code.+Ship.+Repeat.)](https://git.io/typing-svg)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=iit2023271&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
   <a href="https://github.com/iit2023271"><img src="https://img.shields.io/github/followers/iit2023271?label=Follow&style=social" alt="GitHub followers" /></a>
-  <img src="https://img.shields.io/badge/Focus-Android%20Development-3DDC84?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Open%20to-SWE%20%26%20AI%20Internships-00D9FF?style=flat-square" alt="Open to internships" />
 </p>
 
 ## 👋 About Me
 
-I'm a B.Tech Information Technology student at **IIIT Allahabad** (2023–present, CGPA **8.71/10**) and an **Android developer** who builds small, sharp, fully-working apps — **7 Android apps shipped so far**, each signed, versioned, and released with its own APK.
+I'm a **Software Engineer** and B.Tech Information Technology student at **IIIT Allahabad** (2023–2027, CGPA **8.71/10**). I build **AI agents, full-stack web systems, and Android apps** — from an autonomous agent that drives a real browser, to a bakery POS running a live kiosk, to a keyboard that transcribes your phone's speaker and translates it live.
 
-I like working close to the platform: foreground services, overlay windows, Camera2, exact alarms, virtual displays, WebView hybrids. Most of my apps are built **framework-only** — compiled with the raw `aapt2 → javac → d8 → zipalign → apksigner` pipeline, no Gradle magic — so I know exactly what goes into an APK. Offline-first and private by default: if an app doesn't need the internet, it doesn't ask for it.
+My rule is simple: **working software, honest engineering, code you can actually read.** No vaporware, no buzzword soup — just things that run, tested end to end.
 
-- 🔭 Currently exploring **Android / SWE internships**
-- 📱 Building **native Android apps in Java & Kotlin**
-- 💡 I build to learn, and I learn by shipping
-- 🎨 I also design — Adobe After Effects, Premiere Pro, Photoshop
-- ⚡ Fun fact: I once rebuilt entire projects as **type-it-yourself books** so others can learn line by line
+- 🔭 Currently exploring **Software Engineering / AI Engineering internships**
+- 🧠 Deep into **ReAct agents, RAG, tool-calling, and system design**
+- 🏗️ I design, build, test, and ship — frontend, backend, database, deployment
+- 📱 8+ Android apps built and published with releases, demos, and changelogs
+- ⚡ Fun fact: I rebuild my projects as **type-it-yourself books** so others can learn them line by line
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
-  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
-</p>
+**Languages**
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
+
+**Frontend & Backend**
+
+<p align="center">
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+</p>
+
+**Data, AI & Tools**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-**Android:** Activities & Services · Foreground services · BroadcastReceivers · Overlay windows (`TYPE_APPLICATION_OVERLAY`) · Camera2 · Exact alarms & boot rescheduling · App widgets · Accessibility services · Virtual displays · WebView + JS bridges · SQLite · APK signing & release management
-**CS Fundamentals:** Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
+**AI / Agents:** ReAct · RAG · Tool-calling · Vector search (HNSW, pgvector) · LLM grading & query rewriting · Speech (Whisper, Vosk)
+**CS Fundamentals:** Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks · System Design
 
 ---
 
-## 📱 Android Apps I've Shipped
+## 🚀 Featured Projects
 
-### ⏰ [AlarmBoss](https://github.com/iit2023271/AlarmBoss)
-A fast, fully-offline alarm app built for people with **hundreds of alarms**: search by time, label or day; alarms grouped into hour slots; toggle-or-create (never duplicates); 3 home-screen widgets (Quick, Clock, Schedule); system or device-music ringtones; visible snooze that survives reboots.
-**Stack:** Java · SQLite · Exact alarms · App widgets · 100% offline
-
-### 📷 [FloatCam](https://github.com/iit2023271/FloatCam)
-A **floating live camera window** that stays on top of other apps — resizable (S/M/L/FULL), opacity from 10–100%, tap-through mode, and every window control switchable in-app. Preview only: it records, saves and uploads nothing.
-**Stack:** Java · Camera2 · Overlay windows · Foreground service
-
-### 🔍 [FastLens](https://github.com/iit2023271/FastLens)
-**Visual search at the speed of a volume press** — the live camera frame is captured and searched with Google Lens, results overlaid on the camera. No API key needed; honest failure states with Retry.
-**Stack:** Kotlin · CameraX · OkHttp · Lens upload
-
-### 🖼️ [CoverPhoto Mask](https://github.com/iit2023271/CoverPhotoMask-)
-Shows a chosen photo as a **full-screen overlay that lets every tap pass through** to the apps underneath — controlled from a notification, with shake / power-button / auto-off escapes and a fully customisable swipe trigger.
-**Stack:** Java · Overlay windows · Accessibility service · Foreground service
-
-### 🔤 [FullScreen Text](https://github.com/iit2023271/-FullScreenText)
-Type a message and show it **huge, full-screen**, in any colour — say it without talking. Auto-fit text (binary-search font sizing), manual sizing, and slide presets you swipe through like a gallery.
-**Stack:** Java + WebView · JS bridge · Zero permissions · 100% offline
-
-### ⬛ [Black Screen Display](https://github.com/iit2023271/BlackScreenDisplay-)
-A **cue/teleprompter-style** display: white text on pure black, one segment per tap, with font / words-per-tap / brightness controls and a hide button that vanishes the text to pure black.
-**Stack:** Java + WebView · JS bridge · Zero permissions · 100% offline
-
-### 🎮 RemoteBoss
-Control your phone from your laptop while the **real screen stays locked** — an SMS trigger wakes a hidden virtual display, streams it to a laptop viewer, and sends your clicks back in.
-**Stack:** Java · Virtual displays · Shizuku · Accessibility · Python viewer
-
----
-
-## 🚀 Also Built
-
-### 🧁 [Bakery Inventory & Self-Service Kiosk System](https://github.com/iit2023271/inventory-pos-system)
-A full-stack MERN application with **25+ RESTful APIs** — a self-service kiosk for customers plus a powerful owner dashboard. Real-time stock, temporal price history, daily inventory snapshots, custom orders, profit reports, and customer management.
-**Stack:** React 19 · Node.js · Express 5 · MongoDB · Cloudinary · JWT
-🔗 **Live kiosk:** https://inventorysystem-silk.vercel.app/menu
-
-### 🤖 [DocuMind — Agentic RAG Document Assistant](https://github.com/iit2023271/DOCQA)
-A full-stack RAG-based document Q&A system with a **hand-written Reason–Act–Observe agent loop** (no framework). Self-correcting retrieval with LLM relevance grading and query rewriting, HNSW-indexed vector search, and grounded answers with citations.
-**Stack:** Python · FastAPI · PostgreSQL + pgvector · React · OpenAI-compatible LLMs
-
-### 🧑‍💻 [TaskWorker — Autonomous AI Task Worker](https://github.com/iit2023271/Taskworker)
-An autonomous **ReAct agent** that reads a plain-English task, drives a real browser with Playwright, fills forms, verifies its own work with an independent checker, and asks a human before anything irreversible. Built for the CentrAlign AI Engineering Intern task — 11 steps, verified end-to-end, 23 tests passing.
+### 🤖 [TaskWorker — Autonomous AI Task Worker](https://github.com/iit2023271/TaskWorker)
+An autonomous **ReAct agent** that reads a plain-English task, drives a real browser with Playwright, fills forms, verifies its own work with an independent checker, and asks a human before anything irreversible. 11 steps, verified end-to-end, 23 tests passing.
 **Stack:** Python · Playwright · ReAct agent · PDF/file/API tools
+
+### 🧠 [DocuMind — Agentic RAG Document Assistant](https://github.com/iit2023271/DOCQA)
+Full-stack RAG document Q&A with a **hand-written Reason–Act–Observe agent loop** (no framework). Self-correcting retrieval with LLM relevance grading and query rewriting, HNSW-indexed vector search, grounded answers with citations.
+**Stack:** Python · FastAPI · PostgreSQL + pgvector · React
+
+### 🧁 [Bakery Inventory & Self-Service Kiosk](https://github.com/iit2023271/inventory-pos-system)
+Full-stack MERN system with **25+ REST APIs** — self-service customer kiosk plus owner dashboard: real-time stock, temporal price history, daily inventory snapshots, custom orders, profit reports.
+**Stack:** React · Node.js · Express · MongoDB · JWT
+🔗 **Live:** https://inventorysystem-silk.vercel.app/menu
+
+### 🎙️ [VoiceScribe — Speaker Transcription Keyboard](https://github.com/iit2023271/VoiceScribe)
+A Gboard-style keyboard that transcribes **your voice or the phone speaker** (YouTube, reels, lectures) continuously, translates live into **20 languages**, and floats **subtitle popups** over any app. Quick Settings tile, offline mode, optional Whisper upgrade.
+**Stack:** Java · Android IME · AudioPlaybackCapture · Vosk · Whisper
+
+### 📱 More Android apps
+[FloatCam](https://github.com/iit2023271/FloatCam) · [AlarmBoss](https://github.com/iit2023271/AlarmBoss) · [FastLens](https://github.com/iit2023271/FastLens) — floating camera overlay, fast alarm, visual search, and more, each with releases and demo videos.
+
+---
+
+## 💼 Experience
+
+**Junior Researcher — IIIT Allahabad** *(May 2026 – July 2026)*
+Built **NeuroPlay**, a full-stack AI-assisted platform for gamified autism therapy across 6 interactive modules, with real-time facial emotion recognition and body pose estimation (TensorFlow.js, FaceAPI) for adaptive feedback. All inference runs client-side — video never leaves the device.
+
+**College Placement Cell Executive — IIIT Allahabad**
+
+---
+
+## 🏆 Achievements
+
+- 🥇 **NTSE Stage-2 Scholar** — top 2,000 nationwide out of 1M+ candidates
+- 🤖 **Amazon ML Summer School 2026** — top 3,000 out of 1.3 lakh+ candidates
+- 🎯 **JEE Main 2023 — AIR 8,786** out of 1M+ candidates
+- 📚 **Class XII (CBSE) 94.4%** · **Class X 96.16%**
 
 ---
 
@@ -117,24 +128,6 @@ An autonomous **ReAct agent** that reads a plain-English task, drives a real bro
 
 ---
 
-## 📚 Experience
-
-**Junior Researcher — IIIT Allahabad** *(May 2026 – July 2026, Prayagraj)*
-Built **NeuroPlay**, a full-stack AI-assisted web platform for gamified autism therapy across 6 interactive modules (cognitive, motor, socio-emotional), integrating real-time facial emotion recognition and body pose estimation with TensorFlow.js and FaceAPI for adaptive feedback during live therapy sessions.
-
-**College Placement Cell Executive — IIIT Allahabad**
-
----
-
-## 🏆 Achievements
-
-- **NTSE Stage-2 Scholar** — selected among the top 2,000 students nationwide out of over 1 million candidates.
-- **Amazon ML Summer School 2026** — selected among the top 3,000 students nationwide out of over 1.3 lakh candidates.
-- **JEE Main 2023 — AIR 8,786** among over 1 million candidates.
-- **Class XII (CBSE) — 94.4%** · **Class X — 96.16%**
-
----
-
 ## 📫 Connect With Me
 
 <p align="center">
@@ -143,10 +136,8 @@ Built **NeuroPlay**, a full-stack AI-assisted web platform for gamified autism t
   <a href="https://github.com/iit2023271"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
----
-
 <p align="center">
-  <i>Currently exploring Android / SWE internships. If you like what you see, let's talk.</i>
+  <i>Open to Software Engineering & AI Engineering internships. If you like what you see, let's talk.</i>
 </p>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer)
